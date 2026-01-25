@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+
+# Production
+build
+dist
+
+# Misc
+.DS_Store
+.env
+.npm
+*.log
+
+# IDEs
+.vscode
+.idea
+
+# Expo
+.expo/
+*.jks
+*.p12
+*.key
+*.keystore
+
+# System Files
+Thumbs.db

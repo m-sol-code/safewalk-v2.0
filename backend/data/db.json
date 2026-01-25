@@ -1,0 +1,1843 @@
+{
+  "users": [
+    {
+      "_id": "507f1f77bcf86cd799439011",
+      "name": "Guardian",
+      "email": "test@example.com",
+      "password": "$2a$12$sJ3jhFx7T9qlf8Ek..cBTu6s4lQ9EH9woQJ8YbLorCVv9qIPmEfhG",
+      "role": "caregiver",
+      "linkedUsers": [
+        "507f1f77bcf86cd799439012"
+      ]
+    },
+    {
+      "_id": "507f1f77bcf86cd799439012",
+      "name": "Grandpa",
+      "surname": "Joe",
+      "phone": "123456789",
+      "password": "$2a$12$sJ3jhFx7T9qlf8Ek..cBTu6s4lQ9EH9woQJ8YbLorCVv9qIPmEfhG",
+      "role": "senior"
+    },
+    {
+      "_id": "69756fccaf6b6383d94c5d43",
+      "id": "69756fccaf6b6383d94c5d44",
+      "name": "qwe",
+      "surname": "qwe",
+      "email": "qwe@qwe",
+      "phone": "111222555",
+      "password": "$2a$12$.i3NXg9Df6MalDnQzHEbYugAnJN6hCF2CA7v/./83jocqxx55960.",
+      "role": "caregiver",
+      "linkedUsers": [
+        "6975700780b619b34254627d"
+      ]
+    },
+    {
+      "_id": "6975700780b619b34254627d",
+      "id": "6975700780b619b34254627e",
+      "name": "Dg",
+      "surname": "Ryuh",
+      "phone": "111222333",
+      "password": "$2a$12$GoJnijr2zCLkq2rXSm0J/OGMplOWX7N38re0jfZlECFsb.7Fa/Q6u",
+      "role": "senior",
+      "linkedUsers": []
+    }
+  ],
+  "locations": [
+    {
+      "_id": "6975711380b619b34254628c",
+      "user": "6975700780b619b34254627d",
+      "coords": {
+        "latitude": 52.2009619,
+        "longitude": 20.9767245
+      },
+      "isSOS": false,
+      "timestamp": "2026-01-25T01:25:39.537Z"
+    },
+    {
+      "_id": "6975711380b619b34254628b",
+      "user": "6975700780b619b34254627d",
+      "coords": {
+        "latitude": 52.2009619,
+        "longitude": 20.9767245
+      },
+      "isSOS": false,
+      "timestamp": "2026-01-25T01:25:39.536Z"
+    },
+    {
+      "_id": "6975711380b619b34254628a",
+      "user": "6975700780b619b34254627d",
+      "coords": {
+        "latitude": 52.2009619,
+        "longitude": 20.9767245
+      },
+      "isSOS": false,
+      "timestamp": "2026-01-25T01:25:39.528Z"
+    },
+    {
+      "_id": "697570f580b619b342546289",
+      "user": "6975700780b619b34254627d",
+      "coords": {
+        "latitude": 52.2009619,
+        "longitude": 20.9767245
+      },
+      "isSOS": false,
+      "timestamp": "2026-01-25T01:25:09.508Z"
+    },
+    {
+      "_id": "6975706280b619b342546288",
+      "user": "6975700780b619b34254627d",
+      "coords": {
+        "latitude": 52.2009619,
+        "longitude": 20.9767245
+      },
+      "isSOS": false,
+      "timestamp": "2026-01-25T01:22:42.193Z"
+    },
+    {
+      "id": "1769308686098",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:38:06.098Z"
+    },
+    {
+      "id": "1769308716103",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:38:36.103Z"
+    },
+    {
+      "id": "1769308716107",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:38:36.107Z"
+    },
+    {
+      "id": "1769308716115",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:38:36.115Z"
+    },
+    {
+      "id": "1769308716116",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:38:36.116Z"
+    },
+    {
+      "id": "1769308746114",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:39:06.114Z"
+    },
+    {
+      "id": "1769308746115",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:39:06.115Z"
+    },
+    {
+      "id": "1769308746116",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:39:06.116Z"
+    },
+    {
+      "id": "1769308746118",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:39:06.118Z"
+    },
+    {
+      "id": "1769308776127",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:39:36.127Z"
+    },
+    {
+      "id": "1769308776129",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:39:36.129Z"
+    },
+    {
+      "id": "1769308776129",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:39:36.129Z"
+    },
+    {
+      "id": "1769308806131",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:40:06.131Z"
+    },
+    {
+      "id": "1769308806132",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:40:06.132Z"
+    },
+    {
+      "id": "1769308806132",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:40:06.132Z"
+    },
+    {
+      "id": "1769308836128",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:40:36.128Z"
+    },
+    {
+      "id": "1769308836129",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:40:36.129Z"
+    },
+    {
+      "id": "1769308836130",
+      "user": "c40f2dfe-576b-4f75-a587-64b470420b5e",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:40:36.130Z"
+    },
+    {
+      "id": "1769309107005",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:45:07.005Z"
+    },
+    {
+      "id": "1769309137024",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:45:37.024Z"
+    },
+    {
+      "id": "1769309137034",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:45:37.034Z"
+    },
+    {
+      "id": "1769309137098",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:45:37.098Z"
+    },
+    {
+      "id": "1769309167057",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:46:07.057Z"
+    },
+    {
+      "id": "1769309167058",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:46:07.058Z"
+    },
+    {
+      "id": "1769309167169",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:46:07.169Z"
+    },
+    {
+      "id": "1769309197047",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:46:37.047Z"
+    },
+    {
+      "id": "1769309197048",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:46:37.048Z"
+    },
+    {
+      "id": "1769309197206",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:46:37.206Z"
+    },
+    {
+      "id": "1769309227093",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:47:07.093Z"
+    },
+    {
+      "id": "1769309227096",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:47:07.096Z"
+    },
+    {
+      "id": "1769309227247",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:47:07.247Z"
+    },
+    {
+      "id": "1769309320951",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:48:40.951Z"
+    },
+    {
+      "id": "1769309350926",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:49:10.926Z"
+    },
+    {
+      "id": "1769309350928",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:49:10.928Z"
+    },
+    {
+      "id": "1769309350931",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:49:10.931Z"
+    },
+    {
+      "id": "1769309350931",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:49:10.931Z"
+    },
+    {
+      "id": "1769309352386",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:49:12.386Z"
+    },
+    {
+      "id": "1769309380952",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:49:40.952Z"
+    },
+    {
+      "id": "1769309380953",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:49:40.953Z"
+    },
+    {
+      "id": "1769309380955",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:49:40.955Z"
+    },
+    {
+      "id": "1769309380956",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:49:40.956Z"
+    },
+    {
+      "id": "1769309410936",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:50:10.936Z"
+    },
+    {
+      "id": "1769309410938",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:50:10.938Z"
+    },
+    {
+      "id": "1769309410938",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:50:10.938Z"
+    },
+    {
+      "id": "1769309440938",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:50:40.938Z"
+    },
+    {
+      "id": "1769309440938",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:50:40.938Z"
+    },
+    {
+      "id": "1769309440939",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:50:40.939Z"
+    },
+    {
+      "id": "1769309695611",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:54:55.611Z"
+    },
+    {
+      "id": "1769309695612",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:54:55.612Z"
+    },
+    {
+      "id": "1769309695614",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:54:55.614Z"
+    },
+    {
+      "id": "1769309695615",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:54:55.615Z"
+    },
+    {
+      "id": "1769309725583",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:55:25.583Z"
+    },
+    {
+      "id": "1769309725585",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:55:25.585Z"
+    },
+    {
+      "id": "1769309725587",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:55:25.587Z"
+    },
+    {
+      "id": "1769309755589",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:55:55.589Z"
+    },
+    {
+      "id": "1769309755591",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:55:55.591Z"
+    },
+    {
+      "id": "1769309755593",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:55:55.593Z"
+    },
+    {
+      "id": "1769309755593",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:55:55.593Z"
+    },
+    {
+      "id": "1769309785601",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:56:25.601Z"
+    },
+    {
+      "id": "1769309785603",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:56:25.603Z"
+    },
+    {
+      "id": "1769309785603",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:56:25.603Z"
+    },
+    {
+      "id": "1769309815580",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:56:55.580Z"
+    },
+    {
+      "id": "1769309815583",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:56:55.583Z"
+    },
+    {
+      "id": "1769309815584",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:56:55.584Z"
+    },
+    {
+      "id": "1769309815585",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": false,
+      "timestamp": "2026-01-25T02:56:55.585Z"
+    },
+    {
+      "id": "1769309818513",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:56:58.513Z"
+    },
+    {
+      "id": "1769309845575",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:57:25.575Z"
+    },
+    {
+      "id": "1769309845576",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:57:25.576Z"
+    },
+    {
+      "id": "1769309848564",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:57:28.564Z"
+    },
+    {
+      "id": "1769309877697",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:57:57.697Z"
+    },
+    {
+      "id": "1769309907696",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:58:27.696Z"
+    },
+    {
+      "id": "1769309907701",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:58:27.701Z"
+    },
+    {
+      "id": "1769309907703",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:58:27.703Z"
+    },
+    {
+      "id": "1769309937707",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:58:57.707Z"
+    },
+    {
+      "id": "1769309937709",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:58:57.709Z"
+    },
+    {
+      "id": "1769309937712",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:58:57.712Z"
+    },
+    {
+      "id": "1769309967707",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:59:27.707Z"
+    },
+    {
+      "id": "1769309967708",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:59:27.708Z"
+    },
+    {
+      "id": "1769309967715",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:59:27.715Z"
+    },
+    {
+      "id": "1769309997705",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:59:57.705Z"
+    },
+    {
+      "id": "1769309997707",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:59:57.707Z"
+    },
+    {
+      "id": "1769309997718",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T02:59:57.718Z"
+    },
+    {
+      "id": "1769310027682",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:00:27.682Z"
+    },
+    {
+      "id": "1769310027683",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:00:27.683Z"
+    },
+    {
+      "id": "1769310027775",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009611,
+      "longitude": 20.9767948,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:00:27.775Z"
+    },
+    {
+      "id": "1769310118539",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:01:58.539Z"
+    },
+    {
+      "id": "1769310119841",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:01:59.841Z"
+    },
+    {
+      "id": "1769310148521",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:02:28.521Z"
+    },
+    {
+      "id": "1769310148529",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:02:28.529Z"
+    },
+    {
+      "id": "1769310149888",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:02:29.888Z"
+    },
+    {
+      "id": "1769310178547",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:02:58.547Z"
+    },
+    {
+      "id": "1769310178549",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:02:58.549Z"
+    },
+    {
+      "id": "1769310179912",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:02:59.912Z"
+    },
+    {
+      "id": "1769310208527",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:03:28.527Z"
+    },
+    {
+      "id": "1769310208530",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:03:28.530Z"
+    },
+    {
+      "id": "1769310209983",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:03:29.983Z"
+    },
+    {
+      "id": "1769310238517",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:03:58.517Z"
+    },
+    {
+      "id": "1769310238518",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:03:58.518Z"
+    },
+    {
+      "id": "1769310240035",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:04:00.035Z"
+    },
+    {
+      "id": "1769310268521",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:04:28.521Z"
+    },
+    {
+      "id": "1769310268522",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:04:28.522Z"
+    },
+    {
+      "id": "1769310270126",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:04:30.126Z"
+    },
+    {
+      "id": "1769310298552",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:04:58.552Z"
+    },
+    {
+      "id": "1769310298554",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:04:58.554Z"
+    },
+    {
+      "id": "1769310300192",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:05:00.192Z"
+    },
+    {
+      "id": "1769310328529",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:05:28.529Z"
+    },
+    {
+      "id": "1769310328530",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:05:28.530Z"
+    },
+    {
+      "id": "1769310330245",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:05:30.245Z"
+    },
+    {
+      "id": "1769310358526",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:05:58.526Z"
+    },
+    {
+      "id": "1769310358527",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:05:58.527Z"
+    },
+    {
+      "id": "1769310358527",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:05:58.527Z"
+    },
+    {
+      "id": "1769310358528",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:05:58.528Z"
+    },
+    {
+      "id": "1769310388513",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:06:28.513Z"
+    },
+    {
+      "id": "1769310388515",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:06:28.515Z"
+    },
+    {
+      "id": "1769310388516",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:06:28.516Z"
+    },
+    {
+      "id": "1769310418547",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:06:58.547Z"
+    },
+    {
+      "id": "1769310418549",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:06:58.549Z"
+    },
+    {
+      "id": "1769310418557",
+      "user": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:06:58.557Z"
+    },
+    {
+      "id": "1769310626445",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:10:26.445Z"
+    },
+    {
+      "id": "1769310626448",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:10:26.448Z"
+    },
+    {
+      "id": "1769310626449",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:10:26.449Z"
+    },
+    {
+      "id": "1769310626452",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:10:26.452Z"
+    },
+    {
+      "id": "1769310656436",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:10:56.436Z"
+    },
+    {
+      "id": "1769310656438",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:10:56.438Z"
+    },
+    {
+      "id": "1769310656439",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:10:56.439Z"
+    },
+    {
+      "id": "1769310686446",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:26.446Z"
+    },
+    {
+      "id": "1769310686449",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:26.449Z"
+    },
+    {
+      "id": "1769310686451",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:26.451Z"
+    },
+    {
+      "id": "1769310686453",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:26.453Z"
+    },
+    {
+      "id": "1769310716434",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:56.434Z"
+    },
+    {
+      "id": "1769310716435",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:56.435Z"
+    },
+    {
+      "id": "1769310716436",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:11:56.436Z"
+    },
+    {
+      "id": "1769310798145",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:13:18.145Z"
+    },
+    {
+      "id": "1769310801082",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:13:21.082Z"
+    },
+    {
+      "id": "1769310828142",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:13:48.142Z"
+    },
+    {
+      "id": "1769310828144",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:13:48.144Z"
+    },
+    {
+      "id": "1769310828145",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:13:48.145Z"
+    },
+    {
+      "id": "1769310831121",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:13:51.121Z"
+    },
+    {
+      "id": "1769310858146",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.146Z"
+    },
+    {
+      "id": "1769310858149",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:18.149Z"
+    },
+    {
+      "id": "1769310858150",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.150Z"
+    },
+    {
+      "id": "1769310858151",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.151Z"
+    },
+    {
+      "id": "1769310858152",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.152Z"
+    },
+    {
+      "id": "1769310858160",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.160Z"
+    },
+    {
+      "id": "1769310858164",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:18.164Z"
+    },
+    {
+      "id": "1769310858164",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.164Z"
+    },
+    {
+      "id": "1769310858166",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.166Z"
+    },
+    {
+      "id": "1769310858167",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:18.167Z"
+    },
+    {
+      "id": "1769310858839",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:18.839Z"
+    },
+    {
+      "id": "1769310888129",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.129Z"
+    },
+    {
+      "id": "1769310888130",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.130Z"
+    },
+    {
+      "id": "1769310888131",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:48.131Z"
+    },
+    {
+      "id": "1769310888131",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.131Z"
+    },
+    {
+      "id": "1769310888132",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": true,
+      "timestamp": "2026-01-25T03:14:48.132Z"
+    },
+    {
+      "id": "1769310888139",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.139Z"
+    },
+    {
+      "id": "1769310888141",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.141Z"
+    },
+    {
+      "id": "1769310888141",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.141Z"
+    },
+    {
+      "id": "1769310888144",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.144Z"
+    },
+    {
+      "id": "1769310888145",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.145Z"
+    },
+    {
+      "id": "1769310888147",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.147Z"
+    },
+    {
+      "id": "1769310888958",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:14:48.958Z"
+    },
+    {
+      "id": "1769310918129",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.129Z"
+    },
+    {
+      "id": "1769310918130",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.130Z"
+    },
+    {
+      "id": "1769310918132",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.132Z"
+    },
+    {
+      "id": "1769310918133",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.133Z"
+    },
+    {
+      "id": "1769310918136",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.136Z"
+    },
+    {
+      "id": "1769310918140",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.140Z"
+    },
+    {
+      "id": "1769310918142",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.142Z"
+    },
+    {
+      "id": "1769310918144",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.144Z"
+    },
+    {
+      "id": "1769310918144",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:18.144Z"
+    },
+    {
+      "id": "1769310919096",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:19.096Z"
+    },
+    {
+      "id": "1769310948148",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.148Z"
+    },
+    {
+      "id": "1769310948151",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.151Z"
+    },
+    {
+      "id": "1769310948152",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.152Z"
+    },
+    {
+      "id": "1769310948154",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.154Z"
+    },
+    {
+      "id": "1769310948154",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.154Z"
+    },
+    {
+      "id": "1769310948159",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.159Z"
+    },
+    {
+      "id": "1769310948163",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.163Z"
+    },
+    {
+      "id": "1769310948164",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.164Z"
+    },
+    {
+      "id": "1769310948165",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:48.165Z"
+    },
+    {
+      "id": "1769310949126",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:15:49.126Z"
+    },
+    {
+      "id": "1769310978148",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.148Z"
+    },
+    {
+      "id": "1769310978149",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.149Z"
+    },
+    {
+      "id": "1769310978150",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.150Z"
+    },
+    {
+      "id": "1769310978151",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.151Z"
+    },
+    {
+      "id": "1769310978151",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.151Z"
+    },
+    {
+      "id": "1769310978157",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.157Z"
+    },
+    {
+      "id": "1769310978159",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.159Z"
+    },
+    {
+      "id": "1769310978161",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.161Z"
+    },
+    {
+      "id": "1769310978163",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:18.163Z"
+    },
+    {
+      "id": "1769310979222",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:19.222Z"
+    },
+    {
+      "id": "1769311008136",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.136Z"
+    },
+    {
+      "id": "1769311008139",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.139Z"
+    },
+    {
+      "id": "1769311008141",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.141Z"
+    },
+    {
+      "id": "1769311008143",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.143Z"
+    },
+    {
+      "id": "1769311008145",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.145Z"
+    },
+    {
+      "id": "1769311008153",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.153Z"
+    },
+    {
+      "id": "1769311008154",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.154Z"
+    },
+    {
+      "id": "1769311008155",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.155Z"
+    },
+    {
+      "id": "1769311008155",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:48.155Z"
+    },
+    {
+      "id": "1769311009303",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:16:49.303Z"
+    },
+    {
+      "id": "1769311038165",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.165Z"
+    },
+    {
+      "id": "1769311038167",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.167Z"
+    },
+    {
+      "id": "1769311038168",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.168Z"
+    },
+    {
+      "id": "1769311038169",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.169Z"
+    },
+    {
+      "id": "1769311038169",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.169Z"
+    },
+    {
+      "id": "1769311038176",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.176Z"
+    },
+    {
+      "id": "1769311038180",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.180Z"
+    },
+    {
+      "id": "1769311038182",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.182Z"
+    },
+    {
+      "id": "1769311038184",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:18.184Z"
+    },
+    {
+      "id": "1769311039374",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:19.374Z"
+    },
+    {
+      "id": "1769311049504",
+      "user": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "latitude": 52.2009924,
+      "longitude": 20.9768248,
+      "isSOS": false,
+      "timestamp": "2026-01-25T03:17:29.504Z"
+    }
+  ],
+  "caregivers": [
+    {
+      "id": "473bae71-bd2b-418e-ab4c-aa2bf03f03b3",
+      "name": "qwe qwe",
+      "email": "qwe@qwe",
+      "password": "$2a$12$t73drLf.rPzeCuS/0eTLVO3TDjzt5vLXV4UZcT9u7aZpQwbU35AWy"
+    },
+    {
+      "id": "d057c9d6-1be5-48d9-a06a-a78a94b39042",
+      "name": "Mik",
+      "email": "ert@ert",
+      "password": "$2a$12$vXPDLFXdAg8Tu6DT7CAAMe92KAAEcepWKaIz4DG5vUhiBYZqljtIa"
+    }
+  ],
+  "seniors": [
+    {
+      "id": "72dc462f-4ffa-4820-bf31-2647f51b7d03",
+      "caregiverId": "473bae71-bd2b-418e-ab4c-aa2bf03f03b3",
+      "accessCode": "824109",
+      "name": "qew",
+      "surname": "qwe",
+      "age": "78",
+      "medicalInfo": {
+        "condition": "",
+        "meds": "",
+        "doctor": ""
+      },
+      "isSOS": false,
+      "sosTimestamp": "2026-01-25T03:05:30.245Z",
+      "createdAt": "2026-01-25T02:44:59.900Z",
+      "sosAccepted": false
+    },
+    {
+      "id": "7e230d1f-f399-4415-a6f8-7dab812606e0",
+      "caregiverId": "473bae71-bd2b-418e-ab4c-aa2bf03f03b3",
+      "accessCode": "127694",
+      "name": "sad",
+      "surname": "123",
+      "age": "23",
+      "medicalInfo": {
+        "condition": "asd",
+        "meds": "",
+        "doctor": ""
+      },
+      "isSOS": false,
+      "sosTimestamp": "2026-01-25T03:14:48.132Z",
+      "createdAt": "2026-01-25T03:08:57.974Z",
+      "sosAccepted": false
+    }
+  ]
+}
